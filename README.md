@@ -131,7 +131,7 @@ requirements.txt   Dependencies
 
 ## AI use
 
-The code was developed by Gonul Eda Koker with the assistance of Claude (Anthropic). Every step was run on real data and covered by automated tests before it was committed. The full AI-use disclosure is in `docs/AI_USE.md` (coming soon).
+The code was developed with the assistance of Claude (Anthropic). Every step was run on real data and covered by automated tests before it was committed. The full AI-use disclosure is in `docs/AI_USE.md` (coming soon).
 
 ## Project deliverables
 
