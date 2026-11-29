@@ -1,0 +1,21 @@
+ticker,name,sector
+NVDA,NVIDIA Corporation,Technology
+MSFT,Microsoft Corporation,Technology
+AAPL,Apple Inc.,Technology
+AVGO,Broadcom Inc.,Technology
+LLY,Eli Lilly and Company,Healthcare
+JNJ,Johnson & Johnson,Healthcare
+ABBV,AbbVie Inc.,Healthcare
+UNH,UnitedHealth Group Incorporated,Healthcare
+JPM,JP Morgan Chase & Co.,Financial Services
+V,Visa Inc.,Financial Services
+MA,Mastercard Incorporated,Financial Services
+BRK-B,Berkshire Hathaway Inc. (Class B),Financial Services
+WMT,Walmart Inc.,Consumer Defensive
+COST,Costco Wholesale Corporation,Consumer Defensive
+PG,Procter & Gamble Company (The),Consumer Defensive
+KO,Coca-Cola Company (The),Consumer Defensive
+XOM,ExxonMobil Holdings Corporation,Energy
+CVX,Chevron Corporation,Energy
+COP,ConocoPhillips,Energy
+SLB,SLB Limited,Energy
