@@ -141,5 +141,5 @@ The code was developed with the assistance of Claude (Anthropic). Every step was
 | Slides (10 or fewer) | Coming soon |
 | 1-minute Loom video | Coming soon |
 | Test cases and results | `docs/test_results.txt` (more coming soon) |
-| Calculation verification | Coming soon |
+| Calculation verification | `docs/calculation_verification.md` |
 | Screenshots | Coming soon |
