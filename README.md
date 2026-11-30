@@ -95,6 +95,8 @@ The scores and weights are our own simple design choices and are not an investme
 
 A layered modular monolith (one application, three layers):
 
+![Architecture diagram](docs/architecture_diagram.png)
+
 ```
 Presentation   app.py                                   Streamlit screens, no calculations
 Logic          validator.py  analysis.py  strategies.py Rules and calculations
@@ -104,6 +106,7 @@ Data           data_loader.py  models.py  data/*.csv    Reads and checks the sna
 - **Strategy design pattern:** every risk profile is its own small class (`ConservativeStrategy`, `BalancedStrategy`, `GrowthStrategy`) behind one interface. A new profile is a new class and needs no change in the app.
 - **Data preparation** (`refresh_data.py`) works as a pipeline: fetch, clean, validate, store.
 - The app never calls Yahoo Finance while running.
+-The architecture decision is recorded in `docs/ADR-001-architecture.md`.
 
 ## Project structure
 
