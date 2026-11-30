@@ -98,7 +98,7 @@ A layered modular monolith (one application, three layers):
 ![Architecture diagram](docs/architecture_diagram.png)
 
 ```
-Presentation   app.py                                   Streamlit screens, no calculations
+Presentation   app.py                                   Streamlit screens, no business rules
 Logic          validator.py  analysis.py  strategies.py Rules and calculations
 Data           data_loader.py  models.py  data/*.csv    Reads and checks the snapshot
 ```
