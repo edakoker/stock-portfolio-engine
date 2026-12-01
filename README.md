@@ -9,9 +9,9 @@ Educational web app (CMPE 165, Project 2) that suggests a four-stock portfolio f
 | Name | Role |
 |---|---|
 | Gonul Eda Koker | Code, GitHub repository, system architecture |
-| Rachel Tran | Roles to be added |
-| Cindy Tat | Roles to be added |
-| Ayana Ahuja | Roles to be added |
+| Rachel Tran | Data and calculations, calculation verification, slides |
+| Cindy Tat | Problem and requirements, strategy, report editor |
+| Ayana Ahuja | Testing, risks and ethics, screenshots, AI-use disclosure, video |
 
 ## Features
 
@@ -79,7 +79,7 @@ To download the data again (needs internet access), run `python refresh_data.py`
 
 ## How the suggestion is made
 
-1. **Statistics for every stock.** Historical return = (last price - first price) / first price. Volatility = standard deviation of daily returns x square root of 252.
+1. **Statistics for every stock.** Historical return = (last price - first price) / first price. Volatility = sample standard deviation of daily returns x square root of 252.
 2. **Score.** Return and volatility are standardized across the 20 stocks. Each profile combines them differently:
 
    | Profile | Score | Weights of the 4 stocks (best score first) |
@@ -90,6 +90,8 @@ To download the data again (needs internet access), run `python refresh_data.py`
 
 3. **Selection.** The best-scoring stock of each of the three best sectors, plus the best remaining stock. This always gives 4 stocks from at least 3 sectors.
 4. **Dollars.** Weight x amount, in whole cents. The rounding difference goes to the largest position, so the dollars always add up to the amount.
+
+The Balanced profile was first set to 0.5 / 0.5, but on this data it then selected the same stocks as Growth, so we changed it to 0.6 / 0.4.
 
 The scores and weights are our own simple design choices and are not an investment theory.
 
@@ -135,16 +137,15 @@ requirements.txt   Dependencies
 - yfinance is an unofficial library; this is why the app uses a saved snapshot.
 
 ## AI use
-
-The code was developed with the assistance of Claude (Anthropic). Every step was run on real data and covered by automated tests before it was committed. The full AI-use disclosure is in `docs/AI_USE.md` (coming soon).
+The code was developed with the assistance of Claude (Anthropic). The full AI-use disclosure is in Section 12 of the report (`docs/report.pdf`).
 
 ## Project deliverables
 
 | Item | Link |
 |---|---|
-| Report (1,500-2,000 words) | Coming soon |
-| Slides (10 or fewer) | Coming soon |
-| 1-minute Loom video | Coming soon |
+| Report | Coming soon |
+| Slides  | Coming soon |
+| Loom video | Coming soon |
 | Test cases and results | `docs/test_results.txt` (more coming soon) |
 | Calculation verification | `docs/calculation_verification.md` |
 | Screenshots | `docs/screenshots/` |
