@@ -24,6 +24,8 @@ Educational web app (CMPE 165, Project 2) that suggests a four-stock portfolio f
 - Clear error messages for blank, negative, zero, non-numeric, too-precise or out-of-range input.
 - Works **offline**: the app only reads a saved CSV snapshot, never the internet.
 
+![Suggested portfolio](docs/screenshots/03_suggestion.png)
+
 ## Quick start
 
 You need Python 3.10 or newer (developed with 3.11).
@@ -145,4 +147,4 @@ The code was developed with the assistance of Claude (Anthropic). Every step was
 | 1-minute Loom video | Coming soon |
 | Test cases and results | `docs/test_results.txt` (more coming soon) |
 | Calculation verification | `docs/calculation_verification.md` |
-| Screenshots | Coming soon |
+| Screenshots | `docs/screenshots/` |
