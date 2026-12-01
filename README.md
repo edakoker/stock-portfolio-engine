@@ -143,8 +143,8 @@ The code was developed with the assistance of Claude (Anthropic). The full AI-us
 
 | Item | Link |
 |---|---|
-| Report | Coming soon |
-| Slides  | Coming soon |
+| Report |(https://docs.google.com/document/d/1RkKHJtdSJ9fqz7auHu2fbI6xToBVeERRHYVNS2CELVQ/edit?usp=sharing) |
+| Slides  |(https://docs.google.com/presentation/d/18QYSCudvKkAenDWDka4wBSdN-VTmshcr/edit?usp=sharing&ouid=115611372908950405295&rtpof=true&sd=true)|
 | Loom video | (https://www.loom.com/share/eb54ee71094f421c865eba3c248edd24) |
 | Test cases and results | `docs/test_results.txt` |
 | Calculation verification | `docs/calculation_verification.md` |
