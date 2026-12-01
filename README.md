@@ -10,8 +10,8 @@ Educational web app (CMPE 165, Project 2) that suggests a four-stock portfolio f
 |---|---|
 | Gonul Eda Koker | Code, GitHub repository, system architecture |
 | Rachel Tran | Data and calculations, calculation verification, slides |
-| Cindy Tat | Problem and requirements, strategy, report editor |
-| Ayana Ahuja | Testing, risks and ethics, screenshots, AI-use disclosure, video |
+| Cindy Tat | Testing, risks and ethics, screenshots, AI-use disclosure, video  |
+| Ayana Ahuja | Problem and requirements, strategy, report editor|
 
 ## Features
 
