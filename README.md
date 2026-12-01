@@ -145,7 +145,7 @@ The code was developed with the assistance of Claude (Anthropic). The full AI-us
 |---|---|
 | Report | Coming soon |
 | Slides  | Coming soon |
-| Loom video | Coming soon |
-| Test cases and results | `docs/test_results.txt` (more coming soon) |
+| Loom video | (https://www.loom.com/share/eb54ee71094f421c865eba3c248edd24) |
+| Test cases and results | `docs/test_results.txt` |
 | Calculation verification | `docs/calculation_verification.md` |
 | Screenshots | `docs/screenshots/` |
